@@ -1,0 +1,16 @@
+#Environment
+.env
+.env.example
+.env.backup
+.env.production
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.pyc
+
+
+#Node Modules
+backend/node_modules/
+frontend/node_modules/
